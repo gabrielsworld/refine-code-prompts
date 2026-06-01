@@ -5,7 +5,7 @@ Turn rough coding intent into a bounded, verifiable execution prompt before your
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-black)](SKILL.md)
 
-Before/After • Install • What You Get • Usage • Compatibility
+[Before/After](#before--after) • [Install](#install) • [What You Get](#what-you-get) • [Usage](#usage) • [Compatibility](#compatibility)
 
 ---
 
