@@ -6,6 +6,7 @@ description: Refine rough coding requests into concise execution prompts for the
 # Refine Code Prompts
 
 Enter prompt-shaping mode. Do not edit files, run implementation commands, or start the coding task yet.
+If the user's prompt includes this skill, treat it as an explicit request to refine the task prompt only; do not begin executing the task.
 
 Rewrite the user's rough coding request into a concise execution prompt based on what is known about the user, the project, and the current context. Use available conversation context, repository files, docs, conventions, and prior constraints. Do not invent missing facts.
 
